@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Create Email Account</title>
+</head>
+<body bgcolor="#f0f0f0">
+
+  <center>
+    <h2>Create a New Email Account</h2>
+
+    <form action="#" method="POST">
+      <table border="1" cellpadding="8" cellspacing="0" bgcolor="#ffffff">
+        
+        <tr>
+          <td><b>First Name:</b></td>
+          <td><input type="text" name="fname" placeholder="Enter first name" required></td>
+        </tr>
+
+        <tr>
+          <td><b>Last Name:</b></td>
+          <td><input type="text" name="lname" placeholder="Enter last name" required></td>
+        </tr>
+
+        <tr>
+          <td><b>Desired Email:</b></td>
+          <td>
+            <input type="text" name="username" placeholder="username" required>
+            @gmail.com
+          </td>
+        </tr>
+
+        <tr>
+          <td><b>Create Password:</b></td>
+          <td><input type="password" name="password" required></td>
+        </tr>
+
+        <tr>
+          <td><b>Confirm Password:</b></td>
+          <td><input type="password" name="cpassword" required></td>
+        </tr>
+
+        <tr>
+          <td><b>Date of Birth:</b></td>
+          <td><input type="date" name="dob" required></td>
+        </tr>
+
+        <tr>
+          <td><b>Gender:</b></td>
+          <td>
+            <input type="radio" name="gender" value="male" id="m"><label for="m">Male</label>
+            <input type="radio" name="gender" value="female" id="f"><label for="f">Female</label>
+          </td>
+        </tr>
+
+        <tr>
+          <td><b>Mobile Number:</b></td>
+          <td><input type="tel" name="mobile" placeholder="10-digit number" required></td>
+        </tr>
+
+        <tr>
+          <td><b>Recovery Email:</b></td>
+          <td><input type="email" name="recovery_email" placeholder="alternate@email.com"></td>
+        </tr>
+
+        <tr>
+          <td colspan="2" align="center">
+            <input type="checkbox" name="terms" required> I agree to the Terms and Conditions
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="2" align="center">
+            <input type="submit" value="Create Account">
+            <input type="reset" value="Clear">
+          </td>
+        </tr>
+
+      </table>
+    </form>
+  </center>
+
+</body>
+</html>
